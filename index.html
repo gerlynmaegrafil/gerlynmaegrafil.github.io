@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Titik G • The Filipino Crossword Game</title>
+<meta name="description" content="Titik G is a Filipino crossword game. Discover familiar words, culture, and more, one clue at a time.">
+<meta name="theme-color" content="#f5f1e9">
+<meta property="og:title" content="Titik G — The Filipino Crossword Game"><meta property="og:description" content="One clue. One word. A little more Filipino.">
+<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="style.css"><script defer src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="container nav">
+<a class="brand" href="./" aria-label="Titik G home"><img class="brand-icon" src="assets/icon.png" alt=""><span>Titik<span class="brand-g"> G.</span></span></a>
+<button class="menu-toggle icon-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
+<nav id="nav-links" aria-label="Main navigation"><a href="#about">About</a><a href="#play">Try a clue</a><a href="#download">Download</a><a href="privacy.html">Privacy</a></nav>
+<button type="button" class="theme-toggle icon-button" aria-label="Switch color theme"><span class="theme-icon" aria-hidden="true">☾</span></button>
+</div></header>
+<main id="main">
+<section class="hero container">
+<div class="hero-copy">
+<span class="eyebrow"><span class="dot"></span> A Filipino word game</span>
+<h1>Every word<br>has a <em>story.</em></h1>
+<p class="lede">Reconnect with Filipino culture through a crossword made for curious minds. Take it one clue, one letter, and one level at a time.</p>
+<div class="actions"><a class="button primary" href="#download">Get Titik G <span aria-hidden="true">↗</span></a><a class="button secondary" href="#play">Try a clue</a></div>
+<div class="hero-meta"><span>100 Culture levels</span><span>Android</span><span>Free to play</span></div>
+</div>
+<div class="hero-art" aria-label="Illustrative crossword preview">
+<div class="art-top"><span>TITIK G</span><span>FILIPINO WORDS</span></div>
+<div class="board" role="img" aria-label="Decorative word grid spelling TITIK vertically, with horizontal words SALITA, KULTURA, SINING, and AKLAT">
+<!-- Decorative word-grid illustration, not a screenshot of the game. -->
+<div class="tile dark"></div><div class="tile">S</div><div class="tile">A</div><div class="tile">L</div><div class="tile">I</div><div class="tile accent">T</div><div class="tile">A</div><div class="tile dark"></div><div class="tile dark"></div>
+<div class="tile dark"></div><div class="tile dark"></div><div class="tile dark"></div><div class="tile dark"></div><div class="tile dark"></div><div class="tile accent">I</div><div class="tile dark"></div><div class="tile dark"></div><div class="tile dark"></div>
+<div class="tile dark"></div><div class="tile dark"></div><div class="tile">K</div><div class="tile">U</div><div class="tile">L</div><div class="tile accent">T</div><div class="tile">U</div><div class="tile">R</div><div class="tile">A</div>
+<div class="tile dark"></div><div class="tile dark"></div><div class="tile">S</div><div class="tile">I</div><div class="tile">N</div><div class="tile accent">I</div><div class="tile">N</div><div class="tile">G</div><div class="tile dark"></div>
+<div class="tile dark"></div><div class="tile dark"></div><div class="tile dark"></div><div class="tile dark"></div><div class="tile">A</div><div class="tile accent">K</div><div class="tile">L</div><div class="tile">A</div><div class="tile">T</div>
+</div>
+<div class="art-bottom"><span>One letter at a time.</span><span class="art-pill">Illustration</span></div>
+</div>
+</section>
+<section class="section container" id="about">
+<div class="section-head"><p class="eyebrow">THE GAME</p><h2>Words that feel like home.</h2><p>From everyday Filipino vocabulary to the lesser-known corners of our culture.</p></div>
+<div class="feature-grid">
+<article class="feature"><h3>Explore our culture</h3><p>Discover words inspired by Filipino traditions, people, and everyday life.</p></article>
+<article class="feature"><h3>Play at your pace</h3><p>Work through 100 Culture levels in a crossword designed to build familiarity over time.</p></article>
+<article class="feature"><h3>A little help</h3><p>Use three free hints per level, with optional rewarded ads for extra help when available.</p></article>
+</div>
+</section>
+<section id="play" class="section container"><div class="play-panel">
+<div><p class="eyebrow">WORD CHALLENGE</p><h2>Hulaan ang salita.</h2><p>Type a Filipino word from the clue. Try another whenever you're ready.</p><p class="muted small">Browser demo only; separate from the Android game.</p></div>
+<div class="game-card"><div class="game-top"><span id="clue-counter">Clue 1 of 4</span><span id="score">0 solved</span></div><p class="clue" id="clue-text">Taong malapit sa iyong loob.</p><div id="letter-boxes" class="letter-boxes" aria-hidden="true"></div>
+<form id="clue-form"><label class="sr-only" for="answer">Your answer</label><input id="answer" type="text" placeholder="Type your answer" autocomplete="off" autocapitalize="characters" maxlength="20" required><button class="button primary" type="submit">Check</button></form>
+<p id="feedback" class="feedback" role="status" aria-live="polite"></p><div class="game-actions"><button id="hint" type="button" class="text-button">Show a hint</button><button id="new-clue" type="button" class="text-button">Next clue →</button></div></div>
+</div></section>
+<section id="download" class="section container"><div class="download-panel"><img src="assets/icon.png" alt="Titik G app icon" class="app-icon"><div><p class="eyebrow">FOR ANDROID</p><h2>Make a little time for words.</h2><p>Official public download links are not available yet. Store release is pending.</p></div><span class="status"><span class="dot"></span> Coming soon</span><a class="button secondary" href="mailto:titikggame@gmail.com">Ask about the release</a></div></section>
+</main>
+<footer><div class="container footer-inner"><div><a class="brand" href="./"><img class="brand-icon" src="assets/icon.png" alt="">Titik G.</a><p>For the love of Filipino words.</p></div><div class="footer-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:titikggame@gmail.com">Contact</a></div><small>© 2026 Titik G</small></div></footer>
+</body></html>
